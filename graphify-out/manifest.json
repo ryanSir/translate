@@ -1,0 +1,122 @@
+{
+  "Package.swift": {
+    "mtime": 1784873274.1981356,
+    "ast_hash": "9dc3b689bbc548b924465662a5687827",
+    "semantic_hash": "9dc3b689bbc548b924465662a5687827"
+  },
+  "Sources/EurekaTranslator/AccessibilityMonitor.swift": {
+    "mtime": 1784877730.2661426,
+    "ast_hash": "ba10fd62253532f4d7b7531d4da6cc50",
+    "semantic_hash": "ba10fd62253532f4d7b7531d4da6cc50"
+  },
+  "Sources/EurekaTranslator/AppModel.swift": {
+    "mtime": 1784875303.2620318,
+    "ast_hash": "21eddcdecffe30ea327fff645a94ccf3",
+    "semantic_hash": "21eddcdecffe30ea327fff645a94ccf3"
+  },
+  "Sources/EurekaTranslator/Configuration.swift": {
+    "mtime": 1784874969.5505505,
+    "ast_hash": "d94f96614894e4e006a08f63dd3f4d21",
+    "semantic_hash": "d94f96614894e4e006a08f63dd3f4d21"
+  },
+  "Sources/EurekaTranslator/EurekaTranslatorApp.swift": {
+    "mtime": 1784877198.929864,
+    "ast_hash": "b6b78e069e9c70705dc71bcd048a8b91",
+    "semantic_hash": "b6b78e069e9c70705dc71bcd048a8b91"
+  },
+  "Sources/EurekaTranslator/TranslationClient.swift": {
+    "mtime": 1784876212.604727,
+    "ast_hash": "a85019ba9535146fc445edffaac2d4a6",
+    "semantic_hash": "a85019ba9535146fc445edffaac2d4a6"
+  },
+  "Sources/EurekaTranslator/Views.swift": {
+    "mtime": 1784877198.9304738,
+    "ast_hash": "6d811de2378bc86f31b4d3df9178cb84",
+    "semantic_hash": "6d811de2378bc86f31b4d3df9178cb84"
+  },
+  "Tests/EurekaTranslatorTests/TranslationTests.swift": {
+    "mtime": 1784876212.6050909,
+    "ast_hash": "96a512d3e8279b85b1b51f4b6a9428c0",
+    "semantic_hash": "96a512d3e8279b85b1b51f4b6a9428c0"
+  },
+  "scripts/build_app.sh": {
+    "mtime": 1784874412.9650483,
+    "ast_hash": "ed0e51a1a1ac02002bf9aece15ff4eb9",
+    "semantic_hash": "ed0e51a1a1ac02002bf9aece15ff4eb9"
+  },
+  "scripts/generate_icon.swift": {
+    "mtime": 1784873118.860628,
+    "ast_hash": "033e8562d7da06426a5d4bc55e632d12",
+    "semantic_hash": "033e8562d7da06426a5d4bc55e632d12"
+  },
+  "scripts/package_dmg.sh": {
+    "mtime": 1784873118.861007,
+    "ast_hash": "4ce4843dd9054ed79763fd76884409ec",
+    "semantic_hash": "4ce4843dd9054ed79763fd76884409ec"
+  },
+  ".codex/skills/openspec-apply-change/SKILL.md": {
+    "mtime": 1784872682.4738605,
+    "ast_hash": "ce2a0a9a06d2faca1811abfbb536e6cb",
+    "semantic_hash": "ce2a0a9a06d2faca1811abfbb536e6cb"
+  },
+  ".codex/skills/openspec-archive-change/SKILL.md": {
+    "mtime": 1784872682.4740179,
+    "ast_hash": "8debef1d1f6d9ac2cbe1126493d02c6f",
+    "semantic_hash": "8debef1d1f6d9ac2cbe1126493d02c6f"
+  },
+  ".codex/skills/openspec-explore/SKILL.md": {
+    "mtime": 1784872682.4736798,
+    "ast_hash": "15a31009cb6ff1ed750527f0b9641d26",
+    "semantic_hash": "15a31009cb6ff1ed750527f0b9641d26"
+  },
+  ".codex/skills/openspec-propose/SKILL.md": {
+    "mtime": 1784872682.4741495,
+    "ast_hash": "3148e0c377bfb264cebc72dc5bf2fd95",
+    "semantic_hash": "3148e0c377bfb264cebc72dc5bf2fd95"
+  },
+  "README.md": {
+    "mtime": 1784876642.520208,
+    "ast_hash": "23e784b986a2e09a9da54bd6f5bb1b44",
+    "semantic_hash": "23e784b986a2e09a9da54bd6f5bb1b44"
+  },
+  "openspec/changes/build-macos-selection-translator/.openspec.yaml": {
+    "mtime": 1784872684.2159607,
+    "ast_hash": "8fad5d676954a753a46081fb19d66bee",
+    "semantic_hash": "8fad5d676954a753a46081fb19d66bee"
+  },
+  "openspec/changes/build-macos-selection-translator/design.md": {
+    "mtime": 1784877690.968075,
+    "ast_hash": "e26b8052603bd6004651a439fd6818f3",
+    "semantic_hash": "e26b8052603bd6004651a439fd6818f3"
+  },
+  "openspec/changes/build-macos-selection-translator/proposal.md": {
+    "mtime": 1784875028.0328548,
+    "ast_hash": "91cf75ff935807ecc044e06615c7bd4f",
+    "semantic_hash": "91cf75ff935807ecc044e06615c7bd4f"
+  },
+  "openspec/changes/build-macos-selection-translator/specs/floating-translator-ui/spec.md": {
+    "mtime": 1784877080.1777282,
+    "ast_hash": "d183f0103b0d7b008745a5f8139ed9bf",
+    "semantic_hash": "d183f0103b0d7b008745a5f8139ed9bf"
+  },
+  "openspec/changes/build-macos-selection-translator/specs/llm-translation/spec.md": {
+    "mtime": 1784876212.6057215,
+    "ast_hash": "6326993a39c7dc2d294dd69c8210678b",
+    "semantic_hash": "6326993a39c7dc2d294dd69c8210678b"
+  },
+  "openspec/changes/build-macos-selection-translator/specs/macos-distribution/spec.md": {
+    "mtime": 1784876417.2454658,
+    "ast_hash": "2e147645c8db73ad0446475ee25fa2c8",
+    "semantic_hash": "2e147645c8db73ad0446475ee25fa2c8"
+  },
+  "openspec/changes/build-macos-selection-translator/specs/selection-translation/spec.md": {
+    "mtime": 1784877690.9675663,
+    "ast_hash": "63acd983d1bca8b85a7829a65c584ffb",
+    "semantic_hash": "63acd983d1bca8b85a7829a65c584ffb"
+  },
+  "openspec/changes/build-macos-selection-translator/tasks.md": {
+    "mtime": 1784875028.0332878,
+    "ast_hash": "760b9770c3e096ae75f0a8154605a724",
+    "semantic_hash": "760b9770c3e096ae75f0a8154605a724"
+  }
+}
